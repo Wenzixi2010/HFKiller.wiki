@@ -1,9 +1,8 @@
 ## About
-You can use the Kill.bat to kill the Ruijie service(e.g.Keymap registry, RG-CloudManagerRemote, RCC-Guest-Tool and RG-APPL)
+You can use the kill.bat to kill the Ruijie service(e.g.Keymap registry, RG-CloudManagerRemote, RCC-Guest-Tool and RG-APPL)
 
 ## How to use
-Because the damn admin we should Elevate privileges to run Kill.bat
-### 1.password
-pass
-### 2. CVE
-Use the poc.exe(Based on the CVE-2024-30088) to Elevate privileges and run Kill.bat
+Run the main.exe to kill the service
+
+## Principle
+The main.exe use kill.bat to kill the service and use the CVE-2024-30038 Detail to elevate privileges
