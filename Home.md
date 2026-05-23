@@ -1,12 +1,35 @@
-Welcome to the HFKiller wiki!
-## About the wiki
-This wiki will tell you how to use the tools to hack HF (The Affiliated High School of South China Normal University)
+# HFKiller Wiki
 
-## About
-You can use the kill.bat to kill the Ruijie service(e.g.Keymap registry, RG-CloudManagerRemote, RCC-Guest-Tool and RG-APPL)
+Welcome to the **HFKiller** wiki.
 
-## How to use
-Run the main.exe to kill the service
+> **Disclaimer / Legal**: This project is provided for **educational and communication purposes only**. Do not use it for illegal activities. Use at your own risk.
 
-## Principle
-The main.exe use kill.bat to kill the service and use the CVE-2024-30038 Detail to elevate privileges
+## What it does
+
+HFKiller is a Windows utility that:
+
+- Uses a local privilege-escalation proof-of-concept (PoC) flow to obtain a privileged context.
+- Launches an embedded cleanup script (`kill.bat`) with **SYSTEM** privileges.
+- Attempts to remove/disable components commonly found in the Huahua / “electronic reading room management system” environment (reading-room client, remote management tools, keyboard locks, background services, etc.).
+
+## Quick start
+
+1. Download or build `main.exe`.
+2. Run `main.exe`.
+3. The program will extract `kill.bat` into your `%TEMP%` directory, run it as **SYSTEM**, then delete the temporary batch file.
+
+See:
+
+- **Installation**: `Installation.md`
+- **Usage**: `Usage.md`
+- **What the cleanup script changes**: `Cleanup-Script.md`
+
+## Pages
+
+- Installation
+- Usage
+- Build
+- Cleanup Script
+- Security Notes
+- Troubleshooting
+- License
